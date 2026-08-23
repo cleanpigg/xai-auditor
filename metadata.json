@@ -1,0 +1,6 @@
+{
+  "name": "Explainability Auditor",
+  "description": "Responsible AI Assurance platform prototype to systematically evaluate stability, fidelity, cross-method consistency, manipulation resistance, drift, and coverage of ML explanations (SHAP & LIME).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
