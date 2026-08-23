@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xai-auditor"
+version = "0.2.2"
+description = "Quantitative Explainability Auditing and Model Risk Management for Machine Learning"
+readme = "README.md"
+authors = [
+    { name = "Fdere AI, Explainability Auditor Team" }
+]
+license = { text = "Apache-2.0" }
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Quality Assurance",
+]
+keywords = [
+    "xai",
+    "explainable-ai",
+    "shap",
+    "lime",
+    "model-governance",
+    "model-risk-management",
+    "responsible-ai",
+    "auditing"
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+all = [
+    "numpy>=1.20.0",
+    "pandas>=1.3.0",
+    "scikit-learn>=1.0.0",
+    "scipy>=1.7.0",
+    "shap>=0.40.0",
+    "lime>=0.2.0",
+]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "flake8>=5.0.0",
+    "mypy>=1.0.0",
+]
+
+[project.scripts]
+xai-auditor = "xai_auditor.cli.main:main"
+xai-audit = "xai_auditor.cli.main:main"
+
+[project.urls]
+"Homepage" = "https://github.com/cleanpigg/xai-auditor"
+"Documentation" = "https://github.com/cleanpigg/xai-auditor#readme"
+"Bug Tracker" = "https://github.com/cleanpigg/xai-auditor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["xai_auditor*"]
